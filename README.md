@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello! 👋
 
-<!--
-**Krithika-MH/Krithika-MH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m Krithika, a Computer Science and Data Science engineering student with a deep curiosity for innovation and a passion for learning about emerging trends in the field. I love exploring new ideas, solving problems, and participating in hackathons and competitions that challenge my creativity and technical skills.
 
-Here are some ideas to get you started:
+Outside academics, I’m equally passionate about arts and crafts, including crocheting. I run an Instagram page called **‘KriCrafts’** where I share my creations and stay connected to my creative side, a pursuit that beautifully complements my interest in computing and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m eager to explore opportunities that allow me to learn, grow, and make a meaningful impact, while connecting with people whose experiences and guidance I can learn from.
+
+---
+
+## 📫 Connect with me
+
+- 💼 **LinkedIn:** https://www.linkedin.com/in/krithika-m-0627292a0/ 
+- 📧 **Email:** krithikamh13@gmail.com 
+- 📸 **Instagram (KriCrafts):** https://www.instagram.com/kri__crafts 
+
+Have a great day! 🌟
